@@ -13,10 +13,23 @@
 
 ## 👨‍💻 About Me
 
-- 🎓 Currently a **Third-Year CSE (Artificial Intelligence & Machine Learning)** Engineering Student.
-- 🚀 **Career Goal:** AI Engineer, passionate about building intelligent systems.
-- 🌟 **Leadership:** NSS Leader, driving positive community impact.
-- 🧠 Exploring cutting-edge **AI/LLM technologies**, predictive modeling, and scalable full-stack applications.
+I'm **Bhavesh Chaudhary**, a third-year **Computer Science Engineering (AI & ML)** student passionate about building intelligent, data-driven solutions that solve real-world problems.
+
+🚀 Aspiring **AI Engineer**, exploring **Machine Learning, Generative AI, Data Science, and Full-Stack Development**.
+
+🧠 I enjoy transforming ideas into end-to-end projects — from working with large datasets and building ML models to developing scalable applications and AI-powered systems.
+
+💡 Currently building projects across **AI/ML, Business Analytics, ERP systems, and Intelligent Automation**.
+
+🌱 Continuously learning and strengthening my skills in **DSA, AI/ML, Cloud & DevOps technologies**.
+
+🤝 Beyond technology, I serve as an **NSS Leader**, developing my leadership, teamwork, and communication skills.
+
+<br>
+
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&weight=600&size=18&pause=2000&color=00F0FF&center=true&vCenter=true&width=600&lines=Building+AI-powered+products+that+solve+real-world+challenges." alt="Tagline" />
+</p>
 
 <br>
 
