@@ -4,7 +4,7 @@
 
 <div align="center">
   <p align="center">
-    <a href="https://www.linkedin.com/in/bhavesh-chaudhary-1411/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+    <a href="https://www.linkedin.com/in/bhavesh-chaudhary-a73b40354/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
     <a href="https://bhavesh-portfolio-two.vercel.app"><img src="https://img.shields.io/badge/Portfolio-00F0FF?style=for-the-badge&logo=Google-Chrome&logoColor=black" alt="Portfolio" /></a>
   </p>
 </div>
