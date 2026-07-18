@@ -28,7 +28,7 @@ I'm **Bhavesh Chaudhary**, a third-year **Computer Science Engineering (AI & ML)
 <br>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&weight=600&size=18&pause=2000&color=00F0FF&center=true&vCenter=true&width=600&lines=Building+AI-powered+products+that+solve+real-world+challenges." alt="Tagline" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&weight=600&size=16&pause=2000&color=00F0FF&center=true&vCenter=true&width=800&lines=Building+AI-powered+products+that+solve+real-world+challenges." alt="Tagline" />
 </p>
 
 <br>
